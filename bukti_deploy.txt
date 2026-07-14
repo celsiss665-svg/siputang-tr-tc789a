@@ -1,0 +1,19 @@
+=== SimpleStorage ===
+Alamat Kontrak: 0x5FbDB2315678afecb367f032d93F642f64180aa3
+Tx Hash Deploy: 0x883292491d6d48346dc272037666938cb697207d319ea4deee7d35896af1067c
+Tx Hash store(42): (isi dari foto Langkah 5)
+Gas Used: 139955 (deploy)
+Retrieve sebelum: 0 | sesudah: 42
+
+=== CatatanUtang (SIPUTANG) ===
+Alamat Kontrak: 0x9fE46736679d2D9a65F0992F2272dE9f3c7fa6e0
+Tx Hash Deploy: 0xbcbc5e7f5b391bfc68a7b404013f6338260a856b06d46c501118d6e3f59e1004
+Tx Hash catatUtang (manual/cast): 0x49557e2a4aeba0d80fe5c21c827ec4d69b6ddf0bbb306708707ef1be9ee90079 (gas: 140100)
+Tx Hash bayarLunas (manual/cast): 0x2ac85202eb209b445022979ede7356e3da3b87ca5bba3623eee9ad9c52bafced (gas: 47343)
+Tx Hash catatUtang (via aplikasi CLI): (isi dari hasil node app/siputang.js)
+Tx Hash bayarLunas (via aplikasi CLI): (isi dari hasil node app/siputang.js)
+
+=== Geth Private Net (Clique PoA) ===
+Signer Address: 0xfBCC276781b239DFcB7F94D5acCE3f3B27aaF0c3
+Network ID: 786
+Bukti blok naik: 7 → 10 (eth.blockNumber)
